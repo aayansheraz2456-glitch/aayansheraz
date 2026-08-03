@@ -137,11 +137,11 @@ All applications listed below are fully deployed and interactive. Click screensh
       <sub>E-commerce web app for healthcare apparel. Video product hero, interactive catalog filter, and mobile drawer UX built with React, TypeScript, and Tailwind.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://aayansheraz.github.io/elitegrill/">
-        <img src="https://raw.githubusercontent.com/aayansheraz/elitegrill/main/.github/screenshot.png" alt="Elite Grill 3D" />
+      <a href="https://aayansheraz.github.io/elite-grill/">
+        <img src="https://raw.githubusercontent.com/aayansheraz/elite-grill/main/.github/screenshot.png" alt="Elite Grill 3D" />
       </a>
       <br/>
-      <b>Elite Grill 3D</b> &nbsp;·&nbsp; <a href="https://aayansheraz.github.io/elitegrill/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/aayansheraz/elitegrill">Code</a>
+      <b>Elite Grill 3D</b> &nbsp;·&nbsp; <a href="https://aayansheraz.github.io/elite-grill/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/aayansheraz/elite-grill">Code</a>
       <br/>
       <sub>3D restaurant web application featuring custom Three.js WebGL GLTF model rendering (`chicken_hero.glb`), interactive menu, and WebGL lighting.</sub>
     </td>
