@@ -85,6 +85,26 @@ All applications listed below are fully deployed and interactive. Click screensh
       <sub>Marketing web application for a cosmetic clinic in Okara. Built with React, TypeScript, Tailwind v4, and Framer Motion.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aayansheraz.github.io/interactive-flowers/">
+        <img src="https://raw.githubusercontent.com/aayansheraz/interactive-flowers/main/.github/screenshot.png" alt="Interactive Flowers" />
+      </a>
+      <br/>
+      <b>Interactive Flowers</b> &nbsp;·&nbsp; <a href="https://aayansheraz.github.io/interactive-flowers/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/aayansheraz/interactive-flowers">Code</a>
+      <br/>
+      <sub>Algorithmic L-system garden rendered on HTML5 Canvas. Grows, sways, and blooms in real-time via webcam hand tracking with MediaPipe.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aayansheraz.github.io/aayan-cotton/">
+        <img src="https://raw.githubusercontent.com/aayansheraz/aayan-cotton/main/.github/screenshot.png" alt="Aayan Cotton Industries" />
+      </a>
+      <br/>
+      <b>Aayan Cotton Industries</b> &nbsp;·&nbsp; <a href="https://aayansheraz.github.io/aayan-cotton/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/aayansheraz/aayan-cotton">Code</a>
+      <br/>
+      <sub>Corporate website for a medical & surgical devices exporter. Built with handwritten Semantic HTML5, Vanilla CSS, and JavaScript with 100/100 Lighthouse performance.</sub>
+    </td>
+  </tr>
 </table>
 
 <br/>
