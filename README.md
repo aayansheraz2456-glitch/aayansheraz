@@ -1,19 +1,20 @@
 <h1 align="center">Aayan Sheraz</h1>
 
 <p align="center">
-  <b>Frontend Engineer & Creative Developer. I design and build high-performance, animated web applications for real businesses.</b>
+  <b>Frontend & Python Systems Engineer. I design high-performance animated web apps, 3D WebGL experiences, and automated Python desktop systems.</b>
 </p>
 
 <p align="center">
-  Okara, Pakistan &nbsp;·&nbsp; <a href="mailto:aayansheraz2456@gmail.com">aayansheraz2456@gmail.com</a> &nbsp;·&nbsp; Available for Freelance & Agency Work
+  Okara, Pakistan &nbsp;·&nbsp; <a href="mailto:aayansheraz2456@gmail.com">aayansheraz2456@gmail.com</a> &nbsp;·&nbsp; Available for Engineering Roles, Freelance & Agency Work
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Python_3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
   <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
 </p>
@@ -105,15 +106,55 @@ All applications listed below are fully deployed and interactive. Click screensh
       <sub>Corporate website for a medical & surgical devices exporter. Built with handwritten Semantic HTML5, Vanilla CSS, and JavaScript with 100/100 Lighthouse performance.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aayansheraz/cyborg">
+        <img src="https://raw.githubusercontent.com/aayansheraz/cyborg/main/.github/screenshot.png" alt="Cyborg AI Desktop Assistant" />
+      </a>
+      <br/>
+      <b>Cyborg AI Assistant</b> &nbsp;·&nbsp; <a href="https://github.com/aayansheraz/cyborg">Code</a>
+      <br/>
+      <sub>Desktop AI voice & gesture assistant system. Speech-to-text voice recognition, MediaPipe hand tracking, screen vision, and persistent memory persistence in Python.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aayansheraz/leadfinder">
+        <img src="https://img.shields.io/badge/Python_Automation-B2B_Lead_Gen-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="LeadFinder" width="100%" />
+      </a>
+      <br/>
+      <b>LeadFinder Engine</b> &nbsp;·&nbsp; <a href="https://github.com/aayansheraz/leadfinder">Code</a>
+      <br/>
+      <sub>B2B lead scraping & automated pitch drafting engine. Google Search & Maps scraping via SerpAPI, contact enrichment, and automated LLM pitch generation in Python.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aayansheraz.github.io/kova/">
+        <img src="https://raw.githubusercontent.com/aayansheraz/kova/main/.github/screenshot.png" alt="Kova Medical Apparel" />
+      </a>
+      <br/>
+      <b>Kova Medical Apparel</b> &nbsp;·&nbsp; <a href="https://aayansheraz.github.io/kova/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/aayansheraz/kova">Code</a>
+      <br/>
+      <sub>E-commerce web app for healthcare apparel. Video product hero, interactive catalog filter, and mobile drawer UX built with React, TypeScript, and Tailwind.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aayansheraz.github.io/elitegrill/">
+        <img src="https://raw.githubusercontent.com/aayansheraz/elitegrill/main/.github/screenshot.png" alt="Elite Grill 3D" />
+      </a>
+      <br/>
+      <b>Elite Grill 3D</b> &nbsp;·&nbsp; <a href="https://aayansheraz.github.io/elitegrill/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/aayansheraz/elitegrill">Code</a>
+      <br/>
+      <sub>3D restaurant web application featuring custom Three.js WebGL GLTF model rendering (`chicken_hero.glb`), interactive menu, and WebGL lighting.</sub>
+    </td>
+  </tr>
 </table>
 
 <br/>
 
 ## 🛠️ Core Engineering Capabilities
 
-- **Production Client Applications:** End-to-end web engineering for commercial clients—architecture, performance optimization, responsive design, and deployment.
-- **Motion-First & 3D Interactive Frontends:** Advanced 60fps animations, 3D Canvas scenes, and scroll storytelling using React, TypeScript, Three.js, GSAP, and Framer Motion.
-- **Creative Coding & Computer Vision:** Browser-based real-time gesture control and procedural generative art using MediaPipe Vision and L-System algorithms.
+- **Frontend & 3D Web Engineering:** Modern 60fps animations, 3D WebGL scenes (Three.js), scroll storytelling (GSAP, Framer Motion), and React + TypeScript web applications.
+- **Python Systems & Computer Vision:** Desktop AI voice/gesture systems (OpenCV, MediaPipe, Speech-to-Text), multimodal screen vision, and persistent memory architectures.
+- **Data Scraping & B2B Automation:** High-speed lead generation pipelines, SerpAPI web extraction, contact enrichment, and automated pitch drafting engines.
 
 <br/>
 
@@ -128,6 +169,6 @@ All applications listed below are fully deployed and interactive. Click screensh
 
 ## 📬 Contact & Inquiries
 
-Available for technical roles, freelance projects, and agency work.
+Available for engineering roles, freelance projects, and agency work.
 - **Email:** [aayansheraz2456@gmail.com](mailto:aayansheraz2456@gmail.com)
 - **Location:** Okara, Pakistan *(Available worldwide remotely)*
